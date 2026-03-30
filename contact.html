@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Consulting - Contact Us</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- ===== HEADER & NAVIGATION ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Apex Consulting</div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main>
+    <!-- ===== CONTACT HERO ===== -->
+    <section class="hero" style="background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), linear-gradient(135deg, #1A2F5A, #2C3E50);">
+      <div class="hero-content">
+        <h1>Get in <span class="hero-highlight">Touch</span></h1>
+        <p class="hero-subtitle">We'd love to hear from you. Let's discuss how we can help your business thrive.</p>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section>
+      <div class="container">
+        <div class="about-content" style="grid-template-columns: 1fr 1fr; gap: 3rem;">
+          <!-- Contact Form -->
+          <div>
+            <h2>Send us a Message</h2>
+            <form class="contact-form">
+              <div class="form-group">
+                <label for="name">Name *</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone">
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <input type="text" id="subject" name="subject" required>
+              </div>
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" required></textarea>
+              </div>
+              <button type="submit" class="form-submit">Send Message</button>
+            </form>
+          </div>
+
+          <!-- Contact Information -->
+          <div>
+            <h2>Contact Information</h2>
+            
+            <div style="margin-bottom: 2rem;">
+              <h3 style="color: var(--primary-color); margin-bottom: 0.5rem;">📍 Main Office</h3>
+              <p>123 Business Avenue<br>New York, NY 10001<br>United States</p>
+            </div>
+
+            <div style="margin-bottom: 2rem;">
+              <h3 style="color: var(--primary-color); margin-bottom: 0.5rem;">📞 Phone</h3>
+              <p><a href="tel:+15551234567" style="color: var(--text-dark); text-decoration: none;">+1 (555) 123-4567</a></p>
+              <p><strong>Hours:</strong> Monday - Friday, 9:00 AM - 6:00 PM EST</p>
+            </div>
+
+            <div style="margin-bottom: 2rem;">
+              <h3 style="color: var(--primary-color); margin-bottom: 0.5rem;">📧 Email</h3>
+              <p><a href="mailto:info@apexconsulting.com" style="color: var(--text-dark); text-decoration: none;">info@apexconsulting.com</a></p>
+              <p><a href="mailto:support@apexconsulting.com" style="color: var(--text-dark); text-decoration: none;">support@apexconsulting.com</a></p>
+            </div>
+
+            <div>
+              <h3 style="color: var(--primary-color); margin-bottom: 1rem;">Regional Offices</h3>
+              <ul style="list-style: none;">
+                <li style="margin-bottom: 1rem;">
+                  <strong>London Office</strong><br>
+                  45 Fleet Street, London, UK
+                </li>
+                <li style="margin-bottom: 1rem;">
+                  <strong>Singapore Office</strong><br>
+                  101 Robinson Road, Singapore
+                </li>
+                <li>
+                  <strong>Sydney Office</strong><br>
+                  Level 20, 440 Collins Street, Sydney, Australia
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ SECTION ===== -->
+    <section style="background-color: var(--gray-light);">
+      <div class="container">
+        <div class="section-title">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+          <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+            <h3>How long does a typical consulting project take?</h3>
+            <p>Project timelines vary based on scope and complexity. Most projects range from 3 to 12 months. We'll provide a detailed timeline during the initial consultation.</p>
+          </div>
+          <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+            <h3>What is your typical fee structure?</h3>
+            <p>We offer flexible fee models including fixed-price, time-and-materials, and performance-based arrangements. We'll work with you to find the best fit for your budget.</p>
+          </div>
+          <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+            <h3>Do you work with small businesses?</h3>
+            <p>Absolutely! We work with organizations of all sizes, from startups to Fortune 500 companies. We tailor our services to fit your specific needs and budget.</p>
+          </div>
+          <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+            <h3>What industries do you specialize in?</h3>
+            <p>We have expertise across multiple industries including technology, finance, healthcare, manufacturing, retail, and more. Our consultants bring diverse industry experience.</p>
+          </div>
+          <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+            <h3>How do you ensure project success?</h3>
+            <p>We combine strategic planning, expert execution, and continuous monitoring. Regular check-ins, clear KPIs, and client collaboration ensure we stay aligned with your goals.</p>
+          </div>
+          <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+            <h3>Can you provide references?</h3>
+            <p>Yes! We're proud of our work and happy to provide case studies and client references upon request. Our track record speaks for itself.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA SECTION ===== -->
+    <section style="background: linear-gradient(135deg, #1A2F5A, #2C3E50); color: white; text-align: center;">
+      <div class="container">
+        <h2 style="color: white;">Ready to Get Started?</h2>
+        <p style="color: #CCCCCC; margin-bottom: 2rem;">Schedule a free consultation with one of our consultants to discuss your business challenges and opportunities.</p>
+        <a href="#" class="btn btn-primary">Schedule Consultation</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <p>Apex Consulting is a leading global consulting firm specializing in business transformation and strategic growth.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Strategic Planning</a></li>
+          <li><a href="#">Data Analytics</a></li>
+          <li><a href="#">Growth Acceleration</a></li>
+          <li><a href="#">Team Development</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <ul>
+          <li>📧 <a href="mailto:info@apexconsulting.com">info@apexconsulting.com</a></li>
+          <li>📱 +1 (555) 123-4567</li>
+          <li>📍 123 Business Ave, NY 10001</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Apex Consulting. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
