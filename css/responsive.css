@@ -18,27 +18,49 @@
   }
 
   /* Navbar */
+  .navbar {
+    padding: 0 1.25rem;
+  }
+
   .nav-menu {
     position: absolute;
-    left: -100%;
-    top: 70px;
+    top: calc(100% + 0.75rem);
+    left: 1rem;
+    right: 1rem;
     flex-direction: column;
-    background-color: var(--gray-light);
-    width: 100%;
-    text-align: center;
-    transition: 0.3s;
-    gap: 0;
-    padding: 2rem 0;
-    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    align-items: stretch;
+    background-color: rgba(245, 245, 245, 0.98);
+    width: auto;
+    text-align: left;
+    transition: 0.3s ease;
+    gap: 0.25rem;
+    padding: 1rem;
+    border-radius: 16px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-12px);
   }
 
   .nav-menu.active {
-    left: 0;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
   }
 
   .nav-menu li {
-    padding: 1rem 0;
     border-bottom: 1px solid #ddd;
+  }
+
+  .nav-menu li:last-child {
+    border-bottom: none;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 0.85rem 1rem;
   }
 
   .hamburger {

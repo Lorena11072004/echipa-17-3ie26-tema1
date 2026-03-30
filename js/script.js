@@ -6,27 +6,42 @@ document.addEventListener('DOMContentLoaded', function() {
   const navMenu = document.querySelector('.nav-menu');
   const navLinks = document.querySelectorAll('.nav-link');
 
-  // Toggle menu
-  if (hamburger) {
-    hamburger.addEventListener('click', function() {
-      hamburger.classList.toggle('active');
-      navMenu.classList.toggle('active');
+  function closeMenu() {
+    if (!hamburger || !navMenu) return;
+    hamburger.classList.remove('active');
+    navMenu.classList.remove('active');
+    hamburger.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('menu-open');
+  }
+
+  function toggleMenu() {
+    if (!hamburger || !navMenu) return;
+    const isOpen = navMenu.classList.toggle('active');
+    hamburger.classList.toggle('active', isOpen);
+    hamburger.setAttribute('aria-expanded', String(isOpen));
+    document.body.classList.toggle('menu-open', isOpen);
+  }
+
+  if (hamburger && navMenu) {
+    hamburger.addEventListener('click', function(e) {
+      e.stopPropagation();
+      toggleMenu();
     });
   }
 
-  // Close menu when a link is clicked
   navLinks.forEach(link => {
-    link.addEventListener('click', function() {
-      hamburger.classList.remove('active');
-      navMenu.classList.remove('active');
-    });
+    link.addEventListener('click', closeMenu);
   });
 
-  // Close menu when clicking outside
   document.addEventListener('click', function(e) {
-    if (!e.target.closest('.navbar')) {
-      hamburger.classList.remove('active');
-      navMenu.classList.remove('active');
+    if (navMenu && navMenu.classList.contains('active') && !e.target.closest('.navbar')) {
+      closeMenu();
+    }
+  });
+
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      closeMenu();
     }
   });
 
